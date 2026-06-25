@@ -1,0 +1,14 @@
+{
+  "name": "Opposition Preview",
+  "short_name": "Opposition",
+  "description": "Munster opposition preview — gameday info, set piece, kicking and attack detail with video",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1733",
+  "theme_color": "#0a1733",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
